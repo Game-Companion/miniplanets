@@ -1,0 +1,20 @@
+{
+  "api": 1,
+  "name": "Miniplanets",
+  "author": "neolao",
+  "license": "MIT",
+  "credits": "Miniplanets is a free game by Javier Degirolmo, https://github.com/sikthehedgehog/miniplanets (zlib). The addresses come from its source.",
+  "games": [
+    { "console": "megadrive", "crc": "6C531B9D", "title": "Miniplanets REMIX Ver. (REV04)" }
+  ],
+  "values": {
+    "lives": { "at": "0xFF076E", "type": "u8", "max": 9 },
+    "number": { "at": "0xFF076F", "type": "u8", "max": 54 },
+    "stage": { "at": "0xFF0770", "type": "u8", "max": 121 },
+    "keys": { "at": "0xFF0783", "type": "u8", "max": 9 },
+    "time": { "at": "0xFF0886", "type": "u8", "max": 153 },
+    "x": { "at": "0xFF088C", "type": "u8" },
+    "y": { "at": "0xFF088D", "type": "u8" },
+    "angle": { "at": "0xFF088E", "type": "s8", "max": 7 }
+  }
+}
