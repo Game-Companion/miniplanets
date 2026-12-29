@@ -8,7 +8,7 @@ Miniplanets is a free game: this companion is the one to start from when you wan
 
 1. Get the game, free, from [its author's page](https://sik.itch.io/miniplanets). The version is REMIX Ver. (REV04).
 2. Download [`miniplanets.companion`](https://github.com/Game-Companion/miniplanets/releases/latest/download/miniplanets.companion) and put it in the folder of the game.
-3. Start the game in an emulator that shows companions, such as [OmniRetro](https://neolao.github.io/OmniRetro/) 0.26.0 or later.
+3. Start the game in an emulator that shows companions, such as [OmniRetro](https://omniretro.github.io/) 0.26.0 or later.
 
 Tried on an Android emulator, on ten stages of the game, two of them with a boss. False springs, false walls and pits look on the map as they do in the game: finding them is up to you.
 
