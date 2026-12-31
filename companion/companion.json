@@ -1,6 +1,8 @@
 {
   "api": 1,
   "name": "Miniplanets",
+  "version": "1.0.1",
+  "updates": "https://github.com/Game-Companion/miniplanets",
   "author": "neolao",
   "license": "MIT",
   "credits": "Miniplanets is a free game by Javier Degirolmo, https://github.com/sikthehedgehog/miniplanets (zlib). The addresses come from its source.",
